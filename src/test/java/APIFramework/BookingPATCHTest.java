@@ -13,7 +13,7 @@ import java.util.Map;
 
 public class BookingPATCHTest extends BaseTest {
 
-    @Test
+    @Test (groups = {"regression"})
     @Feature("Booking Update")
     @Story("Update partial booking details")
     @Description("Verify that a booking can be updated with partial details")

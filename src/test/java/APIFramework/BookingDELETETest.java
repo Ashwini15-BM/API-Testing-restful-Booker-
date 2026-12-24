@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 
 public class BookingDELETETest extends BaseTest {
 
-    @Test
+    @Test (groups = {"regression"})
     public void verifyBookingDeletion() {
 
         // STEP 1: Prepare booking

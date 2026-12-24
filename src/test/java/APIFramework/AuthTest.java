@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 
 public class AuthTest extends BaseTest {
 
-    @Test
+    @Test (groups = {"smoke"})
     public void verifyTokenGeneration() {
 
         String token = AuthManager.getToken();

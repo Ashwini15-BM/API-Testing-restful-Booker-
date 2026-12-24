@@ -1,0 +1,7 @@
+.idea
+.mvn
+.git
+target
+.allure
+allure-results
+*.iml

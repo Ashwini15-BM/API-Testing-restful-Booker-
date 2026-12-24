@@ -11,7 +11,7 @@ import static io.restassured.RestAssured.given;
 
 public class BookingNegativeTest extends BaseTest {
 
-    @Test
+    @Test (groups = {"regression"})
     public void verifyAllNegativeScenarios() {
 
         SoftAssert softAssert = new SoftAssert();

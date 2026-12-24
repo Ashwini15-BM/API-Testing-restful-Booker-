@@ -11,7 +11,7 @@ import static io.restassured.module.jsv.JsonSchemaValidator.matchesJsonSchemaInC
 
 public class BookingResponseValidationTest extends BaseTest {
 
-    @Test
+    @Test (groups = {"regression"})
     public void validateCompleteBookingResponse() {
 
         // STEP 1: Prepare booking request

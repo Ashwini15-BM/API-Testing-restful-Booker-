@@ -1,7 +1,5 @@
 package APIFramework;
-
 import io.restassured.response.Response;
-
 import static io.restassured.RestAssured.given;
 
 public class AuthClient {
@@ -30,7 +28,6 @@ public class AuthClient {
                     "Authentication failed: " + response.asString()
             );
         }
-
         String token = response.path("token");
 
         if (token == null || token.isBlank()) {
@@ -38,7 +35,6 @@ public class AuthClient {
                     "Authentication response did not contain a token"
             );
         }
-
         return token;
     }
 }

@@ -16,7 +16,7 @@ import org.testng.annotations.Test;
 
 public class BookingUPDATETest extends BaseTest {
 
-    @Test
+    @Test (groups = {"regression"})
     @Feature("Booking Update")
     @Story("Update complete booking details")
     @Description("Verify that a booking can be updated with new details")
